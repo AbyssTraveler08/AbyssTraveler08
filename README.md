@@ -45,6 +45,8 @@ I'm a **B.Tech Computer Science student** interested in building practical, reli
       <p><em>Team lead — Top 10, Technova Hackathon 2026</em></p>
       <p><a href="https://github.com/AbyssTraveler08/vulnex">View repository →</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🕸️ DarkTrace — Threat Intelligence Platform</h3>
       <p>Team contribution as part of CyArt's SOC-domain internship (Module 1, Pod 4). Worked on frontend background effects and visual QA for a threat-intelligence dashboard with an authorized crawler and analyst review workflow.</p>
@@ -52,6 +54,9 @@ I'm a **B.Tech Computer Science student** interested in building practical, reli
       <p><strong>Team handover:</strong> Completed. This is a collaborative project; repository ownership and platform-wide implementation belong to the project team.</p>
       <p><a href="https://github.com/DeeeeJayy/Darktrace">View final project repository →</a></p>
     </td>
+    <td width="50%" valign="top"></td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🧬 PDF Malware Analysis Toolkit</h3>
       <p>A security project for examining PDF files and surfacing suspicious characteristics to support an initial malware-analysis workflow.</p>
