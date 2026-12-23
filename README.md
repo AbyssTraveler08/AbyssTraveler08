@@ -46,6 +46,13 @@ I'm a **B.Tech Computer Science student** interested in building practical, reli
       <p><a href="https://github.com/AbyssTraveler08/vulnex">View repository →</a></p>
     </td>
     <td width="50%" valign="top">
+      <h3>🕸️ DarkTrace — Threat Intelligence Platform</h3>
+      <p>Team contribution as part of CyArt's SOC-domain internship (Module 1, Pod 4). Worked on frontend background effects and visual QA for a threat-intelligence dashboard with an authorized crawler and analyst review workflow.</p>
+      <p><strong>My contribution:</strong> Cyber grid, ambient glow, scanlines, subtle particles, background layering, click-through safeguards, reduced-motion handling, and QA documentation across three dashboard modules.</p>
+      <p><strong>Team handover:</strong> Completed. This is a collaborative project; repository ownership and platform-wide implementation belong to the project team.</p>
+      <p><a href="https://github.com/DeeeeJayy/Darktrace">View final project repository →</a></p>
+    </td>
+    <td width="50%" valign="top">
       <h3>🧬 PDF Malware Analysis Toolkit</h3>
       <p>A security project for examining PDF files and surfacing suspicious characteristics to support an initial malware-analysis workflow.</p>
       <p><strong>Focus:</strong> Python · File analysis · Security tooling</p>
@@ -118,7 +125,7 @@ I'm a **B.Tech Computer Science student** interested in building practical, reli
 ## 💼 Experience & Activities
 
 - **VULNEX — Team Lead:** Led project work on a vulnerability-scanning and reporting tool. The project was selected among the **Top 10 at Technova Hackathon 2026**.
-- **CyArt Tech — SOC-domain internship:** Contributed to QA, Security baseline checker, source-code review, UI validation, troubleshooting, and evidence-based reporting for a threat-intelligence platform.
+- **CyArt Tech — SOC Analyst Intern (10 Aug – 10 Dec 2026):** Contributed to the DarkTrace threat-intelligence platform as a Module 1, Pod 4 member, focusing on React/CSS background effects and frontend visual QA. Implemented cyber-grid, ambient glow, scanline and particle layers; validated layering, click-through behavior, reduced-motion handling and visual consistency across the Command Center, Dark Web Crawler and Threat Intelligence modules. Also contributed to QA documentation and the team's cryptography study.
 - **Phishing Awareness Session — Engineer's Day (15 September 2026):** Co-delivered an awareness session to help participants recognize phishing risks.
 
 ---
