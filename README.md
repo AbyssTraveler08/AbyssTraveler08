@@ -128,7 +128,7 @@ I'm a **B.Tech Computer Science student** interested in building practical, reli
 ## 💼 Experience & Activities
 
 - **VULNEX — Team Lead:** Led project work on a vulnerability-scanning and reporting tool. The project was selected among the **Top 10 at Technova Hackathon 2026**.
-- **CyArt Tech — SOC Analyst Intern (10 Aug – 10 Dec 2026):** Contributed to the DarkTrace threat-intelligence platform as a Module 1, Pod 4 member, focusing on React/CSS background effects and frontend visual QA. Implemented cyber-grid, ambient glow, scanline and particle layers; validated layering, click-through behavior, reduced-motion handling and visual consistency across the Command Center, Dark Web Crawler and Threat Intelligence modules. Also contributed to QA documentation and the team's cryptography study.
+- **CyArt Tech — SOC Analyst Intern (Aug–Dec 2026, completed):** Contributed to the DarkTrace threat-intelligence platform as a Module 1, Pod 4 member, focusing on React/CSS background effects and frontend visual QA. Implemented cyber-grid, ambient glow, scanline and particle layers; validated layering, click-through behavior, reduced-motion handling and visual consistency across the Command Center, Dark Web Crawler and Threat Intelligence modules. Also contributed to QA documentation and the team's cryptography study. The collaborative project was formally handed over on 23 December 2026.
 - **Phishing Awareness Session — Engineer's Day (15 September 2026):** Co-delivered an awareness session to help participants recognize phishing risks.
 
 ---
