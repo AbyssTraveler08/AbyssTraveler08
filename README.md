@@ -45,8 +45,6 @@ I'm a **B.Tech Computer Science student** interested in building practical, reli
       <p><em>Team lead — Top 10, Technova Hackathon 2026</em></p>
       <p><a href="https://github.com/AbyssTraveler08/vulnex">View repository →</a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>🕸️ DarkTrace — Threat Intelligence Platform</h3>
       <p>Team contribution as part of CyArt's SOC-domain internship (Module 1, Pod 4). Worked on frontend background effects and visual QA for a threat-intelligence dashboard with an authorized crawler and analyst review workflow.</p>
@@ -54,7 +52,6 @@ I'm a **B.Tech Computer Science student** interested in building practical, reli
       <p><strong>Team handover:</strong> Completed. This is a collaborative project; repository ownership and platform-wide implementation belong to the project team.</p>
       <p><a href="https://github.com/DeeeeJayy/Darktrace">View final project repository →</a></p>
     </td>
-    <td width="50%" valign="top"></td>
   </tr>
   <tr>
     <td width="50%" valign="top">
@@ -63,34 +60,35 @@ I'm a **B.Tech Computer Science student** interested in building practical, reli
       <p><strong>Focus:</strong> Python · File analysis · Security tooling</p>
       <p><a href="https://github.com/AbyssTraveler08/pdf-malware-analysis-toolkit">View repository →</a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>📁 Secure File Transfer</h3>
       <p>A project exploring secure file-transfer workflows, file-activity monitoring, SHA-256 integrity checks, logging, and security reporting.</p>
       <p><strong>Focus:</strong> File integrity · Monitoring · Logging</p>
       <p><a href="https://github.com/AbyssTraveler08/Secure-File-Transfer">View repository →</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🎣 Phishing Detector</h3>
       <p>A project focused on identifying potential phishing indicators and helping users assess suspicious links or messages.</p>
       <p><strong>Focus:</strong> Python · Phishing awareness · Detection</p>
       <p><a href="https://github.com/AbyssTraveler08/Phishing-Detector">View repository →</a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>🐧 Linux Privilege Escalation</h3>
       <p>A Linux security project for learning about common privilege-escalation checks and system misconfigurations in authorized lab environments.</p>
       <p><strong>Focus:</strong> Linux · System security · Enumeration</p>
       <p><a href="https://github.com/AbyssTraveler08/Linux-Privilege-Escalation">View repository →</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🔑 Password Strength Checker</h3>
       <p>A security utility that evaluates password-strength indicators and encourages better password hygiene.</p>
       <p><strong>Focus:</strong> Python · Password security</p>
       <p><a href="https://github.com/AbyssTraveler08/Password-Strength-Checker">View repository →</a></p>
     </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
